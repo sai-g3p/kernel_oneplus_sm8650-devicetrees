@@ -77,8 +77,8 @@
 		aw8692x_trig_config = /bits/ 8 <0 0 0 1 0 2 0 0
 						0 0 0 1 0 2 0 0
 						0 0 0 1 0 2 0 0>;
-		/* Boost register 0x50 */
-		aw8692x_bst_vol_default = <8500>;
+		/* Boost register 0x38 */
+		aw8692x_bst_vol_default = <7000>;
 		aw8692x_is_enabled_track_en;
 	};
 	/* AWINIC AW86927 Haptic End */
